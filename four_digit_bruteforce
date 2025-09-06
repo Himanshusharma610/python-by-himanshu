@@ -1,0 +1,7 @@
+password="1005" #any random number
+for i in range(1000,10000): 
+    guess=str(i)
+    print("🤔",guess) #add emoji for creativity
+    if (guess == password): 
+        print("password🎯 ",guess)
+        break
